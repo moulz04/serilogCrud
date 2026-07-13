@@ -1,0 +1,22 @@
+<!-- Projet Worker Service .NET 8.0 pour l'envoi d'emails automatisé -->
+<Project Sdk="Microsoft.NET.Sdk.Worker"> 
+  <PropertyGroup> 
+    <!-- Produit un exécutable (pas une bibliothèque) -->
+    <OutputType>Exe</OutputType> 
+    <!-- Cible .NET 8.0 avec support Windows (pour WindowsService) -->
+    <TargetFramework>net8.0-windows</TargetFramework> 
+    <!-- Architecture cible : Windows 64 bits -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier> 
+    <!-- Publication autonome : inclut le runtime .NET dans l'exe -->
+    <SelfContained>true</SelfContained> 
+    <!-- Fusionne tous les binaires en un seul fichier .exe -->
+    <PublishSingleFile>true</PublishSingleFile> 
+  </PropertyGroup> 
+  <ItemGroup> 
+    <!-- Support pour l'exécution en tant que service Windows -->
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.9" /> 
+    <!-- Bibliothèque SMTP complète (remplace SmtpClient obsolète) -->
+    <PackageReference Include="MailKit" Version="4.17.0" /> 
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" /> 
+  </ItemGroup> 
+</Project> 

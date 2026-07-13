@@ -1,0 +1,5 @@
+<!-- Solution Visual Studio (format .slnx) pour le projet EmailService -->
+<Solution>
+  <!-- Référence vers le fichier projet unique de la solution -->
+  <Project Path="EmailService.csproj" />
+</Solution>
